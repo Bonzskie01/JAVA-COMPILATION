@@ -1,0 +1,166 @@
+
+=== New Order ===
+2024-12-07
+SODA POP LEMONADE | banana lemonade (12oz) | ₱56 | 9
+SODA POP LEMONADE | banana lemonade (16oz) | ₱54 | 5
+SODA POP LEMONADE | banana lemonade (22oz) | ₱76 | 5
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 5
+SNACKS | fries ito | ₱45 | 6
+Subtotal: ₱2009
+----------------------------
+=== New Order ===
+2024-12-07
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-08
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-07
+SODA POP LEMONADE | banana lemonade (12oz) | ₱56 | 9
+SODA POP LEMONADE | banana lemonade (16oz) | ₱54 | 5
+SODA POP LEMONADE | banana lemonade (22oz) | ₱76 | 5
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 5
+SNACKS | fries ito | ₱45 | 6
+Subtotal: ₱2009
+----------------------------
+=== New Order ===
+2024-12-07
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-08
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-07
+SODA POP LEMONADE | banana lemonade (12oz) | ₱56 | 9
+SODA POP LEMONADE | banana lemonade (16oz) | ₱54 | 5
+SODA POP LEMONADE | banana lemonade (22oz) | ₱76 | 5
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 5
+SNACKS | fries ito | ₱45 | 6
+Subtotal: ₱2009
+----------------------------
+=== New Order ===
+2024-12-07
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-08
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-07
+SODA POP LEMONADE | banana lemonade (12oz) | ₱56 | 9
+SODA POP LEMONADE | banana lemonade (16oz) | ₱54 | 5
+SODA POP LEMONADE | banana lemonade (22oz) | ₱76 | 5
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 5
+SNACKS | fries ito | ₱45 | 6
+Subtotal: ₱2009
+----------------------------
+=== New Order ===
+2024-12-07
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-08
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-12-07
+SODA POP LEMONADE | banana lemonade (12oz) | ₱56 | 9
+SODA POP LEMONADE | banana lemonade (16oz) | ₱54 | 5
+SODA POP LEMONADE | banana lemonade (22oz) | ₱76 | 5
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 4
+SNACKS | fries ito | ₱45 | 5
+SNACKS | fries ito | ₱45 | 6
+Subtotal: ₱2009
+----------------------------
+=== New Order ===
+2024-01-07
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------
+=== New Order ===
+2024-01-08
+COFFEE | kapeng barako (12oz) | ₱20 | 5
+COFFEE | kapeng barako (16oz) | ₱34 | 4
+COFFEE | kapeng barako (22oz) | ₱54 | 5
+COFFEE | kape ito (12oz) | ₱79 | 7
+COFFEE | kape ito (16oz) | ₱87 | 1
+COFFEE | kape ito (22oz) | ₱95 | 5
+COFFEE | kape ito (22oz) | ₱95 | 6
+Subtotal: ₱2191
+----------------------------

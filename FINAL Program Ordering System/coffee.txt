@@ -1,0 +1,5 @@
+Cold Brew|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Iced coffee\Cold brew.jpg|60|70|80
+Salted Caramel|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Iced coffee\Salted caramel.jpg|90|105|115
+Flat White|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Iced coffee\Flat white.png|80|95|110
+Cold Brew Float|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Iced coffee\Cold brew float.jpg|90|110|130
+Cold Brew Affogato|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Iced coffee\Cold brew affogato.jpg|130|0|0

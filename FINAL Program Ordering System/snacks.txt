@@ -1,0 +1,5 @@
+French Toast|89|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\SNACKS\french toast.jpg
+French Toast w/ Vanilla ice cream|129|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\SNACKS\French toast with vanilla ice cream.jpg
+Crispy Chicken Sandwich|139|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\SNACKS\Crispy Chicken Sandwich.jpg
+Poppers and Fries|149|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\SNACKS\Poppers and fries_.jpg
+Chicken Poppers|149|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\SNACKS\Chicken poppers.jpg
