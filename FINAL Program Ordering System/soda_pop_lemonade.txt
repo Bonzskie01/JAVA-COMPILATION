@@ -1,0 +1,4 @@
+Yakult Lemonade|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Soda pop lemonade\Yakult lemonade.jpg|60|80|95
+Cucumber Lemonade|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Soda pop lemonade\Cucumber-lemonade.jpg|60|80|95
+Pipineapple Lemonade|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Soda pop lemonade\Pineapple Lemonade.jpg|60|80|95
+Apple Lemonade|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\DRINKS\Soda pop lemonade\apple lemonade.jpg|60|80|95

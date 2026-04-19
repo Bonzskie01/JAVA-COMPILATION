@@ -1,0 +1,9 @@
+SOLO order (1pc chicken)|79|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\RICE\Signature fried chicken\1pc-Chickenjoy-Solo.png
+SOLO order (2pc chicken)|129|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\RICE\Signature fried chicken\2pc-Chickenjoy-Solo.png
+BARKADA 4pcs w/ Free Nestea|300|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\RICE\Signature fried chicken\Fried-Chicken-4-pcs-.jpg
+Garlic Parmesan Skewers|129|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\RICE\Save 24 drinks\Garlic parmesan skewers.jpg
+Chicken Tenders|79|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\RICE\Save 24 drinks\Chicken tenders.jpg
+Chicken Poppers|79|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\RICE\Save 24 drinks\Chicken Poppers.jpg
+Chix Fillet|149|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\RICE\Save 24 drinks\Chicken Fillet.jpgEggPlant  Parmesan Poppers|60|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\Products-20241207T130441Z-001\Products\RICE\Save 24 drinks\eggplant parmesan poppers.jpg
+Spring Roll|50|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\RICE\Save 24 drinks\Spring Roll.jpg
+Tofu|50|C:\Users\Jhon loyd Araza\Documents\HTML projects\index folrder\java GUI file\FINAL TASTE AND SEE PROJECT\Products\products\Products\RICE\Save 24 drinks\Tofu.jpg
